@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcondes · Squads de IA</title>
+  <meta name="description" content="Gabriel Marcondes (@marcondes.data). Squads de IA que executam sozinhos. Usar o artificial para viver o natural." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Hanken+Grotesk:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-loading="1">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__meta"><span>Portfólio</span><span>MMXXVI</span></div>
+      <div class="loader__name" aria-label="Marcondes">
+        <span class="loader__char">M</span><span class="loader__char">A</span><span class="loader__char">R</span><span class="loader__char">C</span><span class="loader__char">O</span><span class="loader__char">N</span><span class="loader__char">D</span><span class="loader__char">E</span><span class="loader__char">S</span>
+      </div>
+      <div class="loader__bar"><i id="loaderFill"></i></div>
+      <div class="loader__count"><span id="loaderNum">0</span>%</div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand" data-cursor="hover">marcondes<span>.data</span></a>
+    <nav class="nav__links">
+      <a href="#work" data-cursor="hover"><span>01</span> Trabalho</a>
+      <a href="#pillars" data-cursor="hover"><span>02</span> Pilares</a>
+      <a href="#contact" data-cursor="hover"><span>03</span> Contato</a>
+    </nav>
+    <a href="#contact" class="nav__cta" data-cursor="hover" data-magnetic>Agendar <em>·</em></a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" data-speed="0.85" aria-hidden="true"><img src="assets/hero/hero-hd.webp" alt="Gabriel Marcondes" /></div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__grid">
+        <p class="hero__eyebrow split-up">Gabriel Marcondes · Sócio · Agência Lendá<b>[IA]</b> &amp; Super Agentes</p>
+        <h1 class="hero__title">
+          <span class="mask"><span class="up">MARCONDES</span></span>
+        </h1>
+        <div class="hero__foot">
+          <p class="hero__tagline split-up">O futuro será dividido entre aqueles que constroem<br/>e os que apenas assistem. <em>Escolha o seu lado.</em></p>
+          <div class="hero__actions split-up">
+            <a href="#contact" class="btn btn--solid" data-cursor="hover" data-magnetic>Agendar consultoria</a>
+            <a href="https://www.instagram.com/marcondes.data/" target="_blank" rel="noopener" class="btn btn--ghost" data-cursor="hover" data-magnetic>Seguir o conteúdo</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__side split-up" aria-hidden="true"><span>Performance</span><span>IA</span><span>Produtividade</span></div>
+      <div class="hero__scroll"><span>Role para explorar</span><i></i></div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement" id="statement">
+      <p class="statement__eyebrow reveal"><span>(</span> Tese <span>)</span></p>
+      <p class="statement__text">
+        <span class="words">A inteligência artificial não veio te tornar mais máquina. Veio te devolver o humano: o tempo, o foco, o ócio que cria. Eu uso o artificial para que você viva o natural.</span>
+      </p>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Squads de IA</span><i>✦</i><span>Agentes Autônomos</span><i>✦</i><span>Performance</span><i>✦</i><span>Filosofia</span><i>✦</i><span>Antifrágil</span><i>✦</i>
+        <span>Squads de IA</span><i>✦</i><span>Agentes Autônomos</span><i>✦</i><span>Performance</span><i>✦</i><span>Filosofia</span><i>✦</i><span>Antifrágil</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- MANIFESTO + Criação de Adão -->
+    <section class="manifesto" id="manifesto">
+      <figure class="manifesto__art" aria-hidden="true"><img src="assets/art/creation.webp" alt="" data-speed="1.12" /></figure>
+      <div class="manifesto__inner">
+        <p class="eyebrow reveal">Manifesto</p>
+        <p class="manifesto__text"><span class="words">A maioria digita linha por linha enquanto a IA já automatizou o jogo inteiro. O problema nunca foi falta de tempo, nem de disciplina. É estar no lugar errado, com a estratégia errada.</span></p>
+        <p class="manifesto__sign reveal">O artificial cuida do que se repete. <em>O natural fica com você.</em></p>
+      </div>
+    </section>
+
+    <!-- WORK (galeria horizontal) -->
+    <section class="gallery" id="work">
+      <div class="gallery__intro">
+        <p class="eyebrow">Trabalho selecionado / 2026</p>
+        <h2 class="gallery__title"><span class="mask"><span class="up">O que eu</span></span><span class="mask"><span class="up"><em>publico</em></span></span></h2>
+        <p class="gallery__hint" data-cursor="drag">arraste / role →</p>
+      </div>
+      <div class="gallery__viewport">
+        <div class="gallery__track" id="galleryTrack"><!-- cards via JS --></div>
+      </div>
+    </section>
+
+    <!-- STATUE (widescreen, desmonta / remonta no scroll) -->
+    <section class="statue" id="philo">
+      <canvas class="statue__canvas" id="statueCanvas" data-img="assets/art/aurelius/aurelius-01.webp"></canvas>
+      <div class="statue__scrim" aria-hidden="true"></div>
+      <div class="statue__overlay">
+        <p class="eyebrow">Filosofia</p>
+        <h2 class="philo__quote"><span class="mask"><span class="up">Utilizando o artificial</span></span><span class="mask"><span class="up">para viver o <em>natural</em>.</span></span></h2>
+        <p class="philo__sub">Disciplina não é força de vontade. É arquitetura: sistemas que tornam o caminho certo o caminho fácil.</p>
+        <span class="statue__cap">Marco Aurélio · poeira dourada · role para montar</span>
+      </div>
+    </section>
+
+    <!-- PILLARS -->
+    <section class="pillars" id="pillars">
+      <div class="pillars__head">
+        <p class="eyebrow reveal">No que eu acredito</p>
+        <h2 class="section-title"><span class="mask"><span class="up">Cinco <em>convicções</em></span></span></h2>
+      </div>
+      <ul class="pillars__list" id="pillarsList"><!-- via JS --></ul>
+    </section>
+
+    <!-- CASES (resultados reais) -->
+    <section class="cases" id="cases">
+      <div class="cases__head">
+        <p class="eyebrow reveal">Prova, não promessa</p>
+        <h2 class="section-title"><span class="mask"><span class="up">Quando se <em>constrói</em></span></span></h2>
+        <p class="cases__lead reveal">Filosofia sem resultado é hobby. Estes são alguns: <em>clientes anonimizados, números reais</em>.</p>
+      </div>
+      <ul class="cases__list">
+        <li class="case reveal">
+          <div class="case__c"><span class="case__client">Telecom · B2B</span><span class="case__tag">Aquisição · Vendas</span></div>
+          <b class="case__metric">10,3% <i>→</i> 36,7%</b>
+          <p class="case__desc">Conversão de um canal B2B quase quadruplicada com follow up inteligente e mídia gerada por IA.</p>
+        </li>
+        <li class="case reveal">
+          <div class="case__c"><span class="case__client">Lançamento de alto volume</span><span class="case__tag">Recuperação de carrinho</span></div>
+          <b class="case__metric">R$ 500k<i>+</i></b>
+          <p class="case__desc">Recuperados em abandonos de carrinho (30,4% dos abandonos) por uma única IA, a "Alana".</p>
+        </li>
+        <li class="case reveal">
+          <div class="case__c"><span class="case__client">Expert de marketing &amp; funis</span><span class="case__tag">Clone · Aquisição</span></div>
+          <b class="case__metric">130k<i>+</i> msgs</b>
+          <p class="case__desc">Clone de aquisição: 6 mil leads e R$ 500k+ em vendas a partir de uma feature divertida (sem CTA).</p>
+        </li>
+        <li class="case reveal">
+          <div class="case__c"><span class="case__client">Expert de inteligência emocional</span><span class="case__tag">Clone · Retenção</span></div>
+          <b class="case__metric">300k<i>+</i> msgs/mês</b>
+          <p class="case__desc">Clone terapeuta multiagente que virou a oferta principal do lançamento. Escala a metodologia 24h.</p>
+        </li>
+        <li class="case reveal">
+          <div class="case__c"><span class="case__client">Expert de moda &amp; branding</span><span class="case__tag">Experiência com IA</span></div>
+          <b class="case__metric">3 projetos <i>/</i> 15 dias</b>
+          <p class="case__desc">Trilhas personalizadas e diagnóstico de styling que as próprias alunas compartilham: aquisição orgânica.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PROOF -->
+    <section class="proof" id="proof">
+      <blockquote class="proof__quote"><span class="words">O caos não te para. Te fortalece.</span></blockquote>
+      <p class="proof__sub reveal">A IA transforma volatilidade em vantagem. Antifrágil por design.</p>
+      <div class="proof__stats">
+        <div class="stat reveal"><b data-count="1100" data-suffix="+">0</b><span>agentes criados</span></div>
+        <div class="stat reveal"><b data-count="29" data-suffix="K+">0</b><span>usuários ativos</span></div>
+        <div class="stat reveal"><b data-count="14" data-suffix="M+">0</b><span>mensagens enviadas</span></div>
+      </div>
+      <p class="proof__note">Sócio na Agência Lendá[IA] &amp; Super Agentes</p>
+    </section>
+
+    <!-- ADAM (mosaico interativo) -->
+    <section class="adam" id="adam">
+      <canvas class="adam__canvas" id="adamCanvas" data-img="assets/art/creation.webp" data-cursor="drag" data-cursor-label="pinte"></canvas>
+      <div class="adam__overlay">
+        <p class="adam__hint">Passe o mouse para revelar</p>
+        <h2 class="adam__name">MARCONDES</h2>
+        <p class="adam__sub">Gabriel Marcondes · antifrágil por design</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact">
+      <p class="eyebrow reveal">Vamos conversar</p>
+      <h2 class="cta__title"><span class="mask"><span class="up">Construa.</span></span><span class="mask"><span class="up">Não apenas <em>assista</em>.</span></span></h2>
+      <div class="cta__tracks">
+        <a class="track" href="#" data-cursor="hover" data-magnetic>
+          <span class="track__k">→ Construir junto</span>
+          <span class="track__t">Squads de IA sob medida</span>
+          <span class="track__m">Para experts e empresas que decidiram construir, não assistir.</span>
+        </a>
+        <a class="track track--alt" href="https://www.instagram.com/marcondes.data/" target="_blank" rel="noopener" data-cursor="hover" data-magnetic>
+          <span class="track__k">→ Conteúdo</span>
+          <span class="track__t">Acompanhe @marcondes.data</span>
+          <span class="track__m">Performance, IA e produtividade, sem enrolação.</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__col">
+        <p class="eyebrow">Disponível para</p>
+        <p class="footer__avail">Consultoria · Palestras · Conteúdo</p>
+      </div>
+      <div class="footer__col footer__col--right">
+        <p class="eyebrow">Redes</p>
+        <a href="https://www.instagram.com/marcondes.data/" target="_blank" rel="noopener" data-cursor="hover">Instagram ↗</a>
+        <a href="#" data-cursor="hover">LinkedIn ↗</a>
+        <a href="#" data-cursor="hover">YouTube ↗</a>
+      </div>
+    </div>
+    <div class="footer__big" data-cursor="hover"><span>MARCONDES</span></div>
+    <div class="footer__row">
+      <span>© 2026 · Gabriel Marcondes</span>
+      <a href="#top" class="footer__back" data-cursor="hover" data-magnetic>Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/particles.js"></script>
+</body>
+</html>

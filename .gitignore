@@ -1,0 +1,10 @@
+# dev artifacts (não publicar)
+shots/
+shoot*.js
+*.py
+*.output
+node_modules/
+_*.txt
+
+*.png
+lab/
